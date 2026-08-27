@@ -109,10 +109,6 @@ cask visual-studio-code
 cask warp
 cask zoom
 
-tap homebrew/bundle
-
-tap homebrew/services
-
 tap argon/mas
 
 tap rcmdnk/file
