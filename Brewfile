@@ -94,6 +94,7 @@ tap homebrew/cask
 cask bettertouchtool
 cask claude-code
 cask clipy
+cask copilot-cli
 cask firefox
 cask google-chrome
 cask google-japanese-ime
