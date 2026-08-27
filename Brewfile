@@ -24,17 +24,18 @@ brew icu4c@76
 brew icu4c@78
 brew jpeg-turbo
 brew jq
+brew json-c
 brew lame
 brew leptonica
 brew libarchive
 brew libb2
 brew libdatrie
-brew libiconv
 brew liblinear
 brew libnghttp2
 brew libnghttp3
 brew libngtcp2
 brew libpng
+brew libpsl
 brew libssh2
 brew libthai
 brew libtiff
@@ -56,6 +57,7 @@ brew lzo
 brew m4
 brew mas
 brew mpdecimal
+brew mpg123
 brew nmap
 brew nodebrew
 brew oniguruma
@@ -68,12 +70,12 @@ brew pixman
 brew pkgconf
 brew pngquant
 brew python@3.11
-brew python@3.13
 brew python@3.14
 brew rbenv
 brew readline
 brew ruby-build
 brew sdl2
+brew sdl3
 brew sqlite
 brew streamlink
 brew svt-av1
@@ -89,6 +91,7 @@ brew zstd
 
 tap homebrew/cask
 cask bettertouchtool
+cask claude-code
 cask clipy
 cask firefox
 cask google-chrome
@@ -111,16 +114,15 @@ tap homebrew/services
 tap argon/mas
 
 tap rcmdnk/file
-brew brew-file
 
 tap yt-dlp/taps
 
 # App Store applications
-appstore 302584613 Amazon Kindle (7.58)
-appstore 1024640650 CotEditor (7.0.3)
+appstore 302584613 Amazon Kindle (7.65)
+appstore 1024640650 CotEditor (7.0.8)
 appstore 682658836 GarageBand (10.4.14)
-appstore 784801555 Microsoft OneNote (16.109)
-appstore 823766827 OneDrive (26.070.0414)
+appstore 784801555 Microsoft OneNote (16.112.2)
+appstore 823766827 OneDrive (26.139.0720)
 appstore 425424353 The Unarchiver (4.3.9)
 appstore 417934534 VirtualDJ Home (7.0.5)
-appstore 497799835 Xcode (26.5)
+appstore 497799835 Xcode (26.6)
