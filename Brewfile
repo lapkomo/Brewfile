@@ -15,6 +15,7 @@ brew fontconfig
 brew freetype
 brew fribidi
 brew gettext
+brew gh
 brew giflib
 brew git
 brew glib
